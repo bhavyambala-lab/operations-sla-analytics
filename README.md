@@ -52,6 +52,8 @@ Bhavya K V
 
 Aspiring Data Analyst
 
+##Dashboard Preview
+
 ![Operations Dashboard](Screenshot%202026-12-28%20125955.png)
 
 
