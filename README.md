@@ -54,4 +54,6 @@ Aspiring Data Analyst
 
 ## Dashboard Preview
 
-![Operations Dashboard]()
+operations-sla-analytics
+/Screenshot 2026-12-28 125955.png
+
