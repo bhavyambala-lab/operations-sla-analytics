@@ -34,4 +34,24 @@ This project analyzes 100 customer support tickets using Microsoft Excel to unde
 - Investigate the causes of SLA breaches.
 - Improve the bug-report resolution process.
 - Review workflows for normal-priority tickets.
-- Monitor email support workload and
+- Monitor email support workload and resource allocation.
+
+## Dashboard Features
+- Interactive KPI cards.
+- SLA compliance visualization.
+- Ticket category analysis.
+- Support channel analysis.
+- Average resolution time by priority.
+- Interactive Priority slicer.
+
+## Project Files
+- `Operations_SLA_Analytics_Dashboard.xlsx` – Excel dashboard and analysis.
+
+## Author
+Bhavya K V
+
+Aspiring Data Analyst
+
+## Dashboard Preview
+
+![Operations Dashboard]()
